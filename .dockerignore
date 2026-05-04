@@ -1,0 +1,33 @@
+# Dépendances (réinstallées dans le container)
+node_modules
+npm-debug.log*
+
+# Build Next.js
+.next
+
+# Données locales (remplacées par le volume Docker)
+data/db.json
+
+# Fichiers d'environnement (injectés via docker-compose)
+.env
+.env.local
+.env.development
+.env.production
+
+# Git
+.git
+.gitignore
+
+# Éditeurs
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docs et scripts non nécessaires au runtime
+README.md
+*.zip
