@@ -83,10 +83,7 @@ export default function LoginPage() {
           </div>
         </div>
 
-        <div style={{ marginTop: 24, background: "rgba(201,168,76,0.1)", border: "1px solid rgba(201,168,76,0.2)", padding: 16, fontSize: 12, color: "var(--muted)" }}>
-          <strong style={{ color: "var(--gold-light)" }}>Compte admin par défaut :</strong><br />
-          Email : admin@platform.com &nbsp;|&nbsp; Mot de passe : admin123
-        </div>
+       
       </div>
     </div>
   );
