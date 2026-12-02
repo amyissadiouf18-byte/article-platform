@@ -2,19 +2,14 @@
 
 Application Next.js complète avec système de publication d'articles et validation admin.
 
-## 🚀 Installation
+## Installation
 
 ```bash
 npm install
 npm run dev
 ```
-Ouvrez http://localhost:3000
 
-## 🔐 Compte admin par défaut
-- Email : admin@platform.com
-- Mot de passe : admin123
-
-## ✅ Fonctionnalités
+## ✅Fonctionnalités
 
 **Auteur (user)**
 - Inscription / Connexion
@@ -35,7 +30,7 @@ Ouvrez http://localhost:3000
 - Article approuvé → visible par tous
 - Article en attente/refusé → visible uniquement par l'auteur et l'admin
 
-## 🏗️ Stack
+##  Stack
 - Next.js 15 (App Router) + TypeScript
 - NextAuth v5 (JWT sessions)
 - Base de données JSON locale (remplacer par Prisma + PostgreSQL en prod)
